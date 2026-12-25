@@ -1,0 +1,198 @@
+profile lecture    p=1  dims=[1]     N=200  M=100  loop   15.975 s  compute  15.969  exchange  0.001  wait  0.000
+profile lecture    p=4  dims=[4]     N=200  M=100  loop    4.685 s  compute   4.398  exchange  0.383  wait  0.000
+profile numpy      p=1  dims=[1]     N=200  M=4000 loop    5.503 s  compute   5.489  exchange  0.010  wait  0.000
+profile numpy      p=16 dims=[16]    N=200  M=4000 loop    2.455 s  compute   0.866  exchange  1.657  wait  0.000
+profile shift      p=16 dims=[16]    N=200  M=4000 loop    3.099 s  compute   0.920  exchange  2.248  wait  0.000
+profile overlap    p=16 dims=[16]    N=200  M=4000 loop    6.209 s  compute   1.481  exchange  0.000  wait  5.050
+stages  lecture    p=1  dims=[1]     N=200  M=100  loop   11.424 s  compute  11.422  exchange  0.001  wait  0.000
+stages  lecture    p=2  dims=[2]     N=200  M=100  loop    6.411 s  compute   6.346  exchange  0.104  wait  0.000
+stages  lecture    p=4  dims=[4]     N=200  M=100  loop    4.285 s  compute   3.996  exchange  0.575  wait  0.000
+stages  lecture    p=6  dims=[6]     N=200  M=100  loop    3.329 s  compute   3.126  exchange  0.457  wait  0.000
+stages  lecture    p=8  dims=[8]     N=200  M=100  loop    2.977 s  compute   2.787  exchange  0.441  wait  0.000
+stages  lecture    p=9  dims=[9]     N=200  M=100  loop    2.518 s  compute   2.427  exchange  0.379  wait  0.000
+stages  lecture    p=12 dims=[12]    N=200  M=100  loop    2.452 s  compute   1.969  exchange  0.768  wait  0.000
+stages  lecture    p=16 dims=[16]    N=200  M=100  loop    2.511 s  compute   1.495  exchange  1.244  wait  0.000
+stages  numpy      p=1  dims=[1]     N=200  M=4000 loop    5.881 s  compute   5.870  exchange  0.008  wait  0.000
+stages  shift      p=1  dims=[1]     N=200  M=4000 loop    5.458 s  compute   5.425  exchange  0.030  wait  0.000
+stages  persistent p=1  dims=[1]     N=200  M=4000 loop    5.351 s  compute   5.322  exchange  0.026  wait  0.000
+stages  overlap    p=1  dims=[1]     N=200  M=4000 loop    5.456 s  compute   5.434  exchange  0.000  wait  0.017
+stages  numpy      p=2  dims=[2]     N=200  M=4000 loop    4.062 s  compute   4.002  exchange  0.118  wait  0.000
+stages  shift      p=2  dims=[2]     N=200  M=4000 loop    4.043 s  compute   3.947  exchange  0.116  wait  0.000
+stages  persistent p=2  dims=[2]     N=200  M=4000 loop    3.884 s  compute   3.825  exchange  0.140  wait  0.000
+stages  overlap    p=2  dims=[2]     N=200  M=4000 loop    3.818 s  compute   3.783  exchange  0.000  wait  0.050
+stages  numpy      p=4  dims=[4]     N=200  M=4000 loop    1.252 s  compute   1.175  exchange  0.155  wait  0.000
+stages  shift      p=4  dims=[4]     N=200  M=4000 loop    1.405 s  compute   1.261  exchange  0.224  wait  0.000
+stages  persistent p=4  dims=[4]     N=200  M=4000 loop    1.308 s  compute   1.210  exchange  0.170  wait  0.000
+stages  overlap    p=4  dims=[4]     N=200  M=4000 loop    1.384 s  compute   1.310  exchange  0.000  wait  0.157
+stages  numpy      p=6  dims=[6]     N=200  M=4000 loop    1.322 s  compute   1.178  exchange  0.427  wait  0.000
+stages  shift      p=6  dims=[6]     N=200  M=4000 loop    1.330 s  compute   1.030  exchange  0.442  wait  0.000
+stages  persistent p=6  dims=[6]     N=200  M=4000 loop    1.370 s  compute   1.081  exchange  0.409  wait  0.000
+stages  overlap    p=6  dims=[6]     N=200  M=4000 loop    1.512 s  compute   1.296  exchange  0.000  wait  0.446
+stages  numpy      p=8  dims=[8]     N=200  M=4000 loop    1.900 s  compute   1.150  exchange  0.881  wait  0.000
+stages  shift      p=8  dims=[8]     N=200  M=4000 loop    1.353 s  compute   1.144  exchange  0.307  wait  0.000
+stages  persistent p=8  dims=[8]     N=200  M=4000 loop    1.254 s  compute   1.060  exchange  0.273  wait  0.000
+stages  overlap    p=8  dims=[8]     N=200  M=4000 loop    1.526 s  compute   1.474  exchange  0.000  wait  0.446
+stages  numpy      p=9  dims=[9]     N=200  M=4000 loop    1.192 s  compute   1.074  exchange  0.273  wait  0.000
+stages  shift      p=9  dims=[9]     N=200  M=4000 loop    1.198 s  compute   1.055  exchange  0.253  wait  0.000
+stages  persistent p=9  dims=[9]     N=200  M=4000 loop    1.179 s  compute   1.042  exchange  0.280  wait  0.000
+stages  overlap    p=9  dims=[9]     N=200  M=4000 loop    1.460 s  compute   1.368  exchange  0.000  wait  0.336
+stages  numpy      p=12 dims=[12]    N=200  M=4000 loop    1.104 s  compute   0.896  exchange  0.276  wait  0.000
+stages  shift      p=12 dims=[12]    N=200  M=4000 loop    1.187 s  compute   0.905  exchange  0.367  wait  0.000
+stages  persistent p=12 dims=[12]    N=200  M=4000 loop    1.217 s  compute   0.901  exchange  0.396  wait  0.000
+stages  overlap    p=12 dims=[12]    N=200  M=4000 loop    1.508 s  compute   1.278  exchange  0.000  wait  0.472
+stages  numpy      p=16 dims=[16]    N=200  M=4000 loop    3.745 s  compute   0.799  exchange  3.011  wait  0.000
+stages  shift      p=16 dims=[16]    N=200  M=4000 loop    2.031 s  compute   0.757  exchange  1.268  wait  0.000
+stages  persistent p=16 dims=[16]    N=200  M=4000 loop    1.792 s  compute   0.781  exchange  1.019  wait  0.000
+stages  overlap    p=16 dims=[16]    N=200  M=4000 loop    2.141 s  compute   1.117  exchange  0.000  wait  1.280
+stages  numpy      p=4  dims=[2, 2]  N=200  M=4000 loop    1.392 s  compute   1.253  exchange  0.210  wait  0.000
+stages  shift      p=4  dims=[2, 2]  N=200  M=4000 loop    1.429 s  compute   1.277  exchange  0.247  wait  0.000
+stages  persistent p=4  dims=[2, 2]  N=200  M=4000 loop    1.341 s  compute   1.247  exchange  0.170  wait  0.000
+stages  overlap    p=4  dims=[2, 2]  N=200  M=4000 loop    1.557 s  compute   1.466  exchange  0.000  wait  0.172
+stages  numpy      p=6  dims=[3, 2]  N=200  M=4000 loop    1.417 s  compute   1.140  exchange  0.440  wait  0.000
+stages  shift      p=6  dims=[3, 2]  N=200  M=4000 loop    1.516 s  compute   1.206  exchange  0.389  wait  0.000
+stages  persistent p=6  dims=[3, 2]  N=200  M=4000 loop    1.498 s  compute   1.213  exchange  0.447  wait  0.000
+stages  overlap    p=6  dims=[3, 2]  N=200  M=4000 loop    1.861 s  compute   1.565  exchange  0.000  wait  0.501
+stages  numpy      p=8  dims=[4, 2]  N=200  M=4000 loop    1.329 s  compute   1.112  exchange  0.402  wait  0.000
+stages  shift      p=8  dims=[4, 2]  N=200  M=4000 loop    1.356 s  compute   1.093  exchange  0.383  wait  0.000
+stages  persistent p=8  dims=[4, 2]  N=200  M=4000 loop    1.286 s  compute   1.113  exchange  0.363  wait  0.000
+stages  overlap    p=8  dims=[4, 2]  N=200  M=4000 loop    1.739 s  compute   1.500  exchange  0.000  wait  0.459
+stages  numpy      p=9  dims=[3, 3]  N=200  M=4000 loop    1.250 s  compute   1.071  exchange  0.287  wait  0.000
+stages  shift      p=9  dims=[3, 3]  N=200  M=4000 loop    1.272 s  compute   1.044  exchange  0.317  wait  0.000
+stages  persistent p=9  dims=[3, 3]  N=200  M=4000 loop    1.207 s  compute   1.044  exchange  0.299  wait  0.000
+stages  overlap    p=9  dims=[3, 3]  N=200  M=4000 loop    1.839 s  compute   1.678  exchange  0.000  wait  0.580
+stages  numpy      p=12 dims=[4, 3]  N=200  M=4000 loop    1.618 s  compute   0.898  exchange  0.733  wait  0.000
+stages  shift      p=12 dims=[4, 3]  N=200  M=4000 loop    1.753 s  compute   0.889  exchange  0.858  wait  0.000
+stages  persistent p=12 dims=[4, 3]  N=200  M=4000 loop    1.134 s  compute   0.924  exchange  0.228  wait  0.000
+stages  overlap    p=12 dims=[4, 3]  N=200  M=4000 loop    1.950 s  compute   1.689  exchange  0.000  wait  0.661
+stages  numpy      p=16 dims=[4, 4]  N=200  M=4000 loop    1.959 s  compute   0.759  exchange  1.222  wait  0.000
+stages  shift      p=16 dims=[4, 4]  N=200  M=4000 loop    2.055 s  compute   0.744  exchange  1.303  wait  0.000
+stages  persistent p=16 dims=[4, 4]  N=200  M=4000 loop    1.915 s  compute   0.763  exchange  1.163  wait  0.000
+stages  overlap    p=16 dims=[4, 4]  N=200  M=4000 loop    3.418 s  compute   1.587  exchange  0.000  wait  2.203
+stages  lecture    p=1  dims=[1]     N=200  M=100  loop   11.937 s  compute  11.935  exchange  0.001  wait  0.000
+stages  lecture    p=2  dims=[2]     N=200  M=100  loop    7.307 s  compute   7.179  exchange  0.211  wait  0.000
+stages  lecture    p=4  dims=[4]     N=200  M=100  loop    3.820 s  compute   3.576  exchange  0.713  wait  0.000
+stages  lecture    p=6  dims=[6]     N=200  M=100  loop    3.932 s  compute   3.464  exchange  1.110  wait  0.000
+stages  lecture    p=8  dims=[8]     N=200  M=100  loop    2.650 s  compute   2.560  exchange  0.708  wait  0.000
+stages  lecture    p=9  dims=[9]     N=200  M=100  loop    2.432 s  compute   2.399  exchange  0.648  wait  0.000
+stages  lecture    p=12 dims=[12]    N=200  M=100  loop    2.368 s  compute   1.937  exchange  0.740  wait  0.000
+stages  lecture    p=16 dims=[16]    N=200  M=100  loop    2.369 s  compute   1.572  exchange  1.161  wait  0.000
+stages  numpy      p=1  dims=[1]     N=200  M=4000 loop    5.772 s  compute   5.763  exchange  0.006  wait  0.000
+stages  shift      p=1  dims=[1]     N=200  M=4000 loop    5.705 s  compute   5.672  exchange  0.030  wait  0.000
+stages  persistent p=1  dims=[1]     N=200  M=4000 loop    5.285 s  compute   5.256  exchange  0.026  wait  0.000
+stages  overlap    p=1  dims=[1]     N=200  M=4000 loop    5.648 s  compute   5.628  exchange  0.000  wait  0.016
+stages  numpy      p=2  dims=[2]     N=200  M=4000 loop    3.949 s  compute   3.902  exchange  0.130  wait  0.000
+stages  shift      p=2  dims=[2]     N=200  M=4000 loop    3.928 s  compute   3.847  exchange  0.185  wait  0.000
+stages  persistent p=2  dims=[2]     N=200  M=4000 loop    3.698 s  compute   3.647  exchange  0.198  wait  0.000
+stages  overlap    p=2  dims=[2]     N=200  M=4000 loop    3.965 s  compute   3.897  exchange  0.000  wait  0.190
+stages  numpy      p=4  dims=[4]     N=200  M=4000 loop    1.639 s  compute   1.440  exchange  0.364  wait  0.000
+stages  shift      p=4  dims=[4]     N=200  M=4000 loop    1.290 s  compute   1.179  exchange  0.178  wait  0.000
+stages  persistent p=4  dims=[4]     N=200  M=4000 loop    1.139 s  compute   1.086  exchange  0.076  wait  0.000
+stages  overlap    p=4  dims=[4]     N=200  M=4000 loop    1.396 s  compute   1.364  exchange  0.000  wait  0.244
+stages  numpy      p=6  dims=[6]     N=200  M=4000 loop    1.389 s  compute   1.050  exchange  0.397  wait  0.000
+stages  shift      p=6  dims=[6]     N=200  M=4000 loop    1.398 s  compute   1.111  exchange  0.464  wait  0.000
+stages  persistent p=6  dims=[6]     N=200  M=4000 loop    1.310 s  compute   1.068  exchange  0.334  wait  0.000
+stages  overlap    p=6  dims=[6]     N=200  M=4000 loop    1.388 s  compute   1.217  exchange  0.000  wait  0.302
+stages  numpy      p=8  dims=[8]     N=200  M=4000 loop    1.236 s  compute   1.118  exchange  0.249  wait  0.000
+stages  shift      p=8  dims=[8]     N=200  M=4000 loop    1.250 s  compute   1.126  exchange  0.341  wait  0.000
+stages  persistent p=8  dims=[8]     N=200  M=4000 loop    1.236 s  compute   1.045  exchange  0.306  wait  0.000
+stages  overlap    p=8  dims=[8]     N=200  M=4000 loop    1.482 s  compute   1.287  exchange  0.000  wait  0.431
+stages  numpy      p=9  dims=[9]     N=200  M=4000 loop    1.165 s  compute   1.022  exchange  0.304  wait  0.000
+stages  shift      p=9  dims=[9]     N=200  M=4000 loop    1.190 s  compute   1.016  exchange  0.281  wait  0.000
+stages  persistent p=9  dims=[9]     N=200  M=4000 loop    1.149 s  compute   0.992  exchange  0.295  wait  0.000
+stages  overlap    p=9  dims=[9]     N=200  M=4000 loop    1.438 s  compute   1.334  exchange  0.000  wait  0.439
+stages  numpy      p=12 dims=[12]    N=200  M=4000 loop    1.302 s  compute   0.886  exchange  0.493  wait  0.000
+stages  shift      p=12 dims=[12]    N=200  M=4000 loop    1.362 s  compute   0.883  exchange  0.531  wait  0.000
+stages  persistent p=12 dims=[12]    N=200  M=4000 loop    1.351 s  compute   0.893  exchange  0.519  wait  0.000
+stages  overlap    p=12 dims=[12]    N=200  M=4000 loop    1.376 s  compute   1.260  exchange  0.000  wait  0.351
+stages  numpy      p=16 dims=[16]    N=200  M=4000 loop    1.775 s  compute   0.752  exchange  1.092  wait  0.000
+stages  shift      p=16 dims=[16]    N=200  M=4000 loop    1.991 s  compute   0.769  exchange  1.260  wait  0.000
+stages  persistent p=16 dims=[16]    N=200  M=4000 loop    1.788 s  compute   0.782  exchange  1.066  wait  0.000
+stages  overlap    p=16 dims=[16]    N=200  M=4000 loop    2.395 s  compute   1.167  exchange  0.000  wait  1.489
+stages  numpy      p=4  dims=[2, 2]  N=200  M=4000 loop    1.342 s  compute   1.249  exchange  0.190  wait  0.000
+stages  shift      p=4  dims=[2, 2]  N=200  M=4000 loop    1.320 s  compute   1.187  exchange  0.200  wait  0.000
+stages  persistent p=4  dims=[2, 2]  N=200  M=4000 loop    1.222 s  compute   1.157  exchange  0.106  wait  0.000
+stages  overlap    p=4  dims=[2, 2]  N=200  M=4000 loop    1.556 s  compute   1.451  exchange  0.000  wait  0.174
+stages  numpy      p=6  dims=[3, 2]  N=200  M=4000 loop    1.355 s  compute   1.100  exchange  0.382  wait  0.000
+stages  shift      p=6  dims=[3, 2]  N=200  M=4000 loop    1.456 s  compute   1.211  exchange  0.385  wait  0.000
+stages  persistent p=6  dims=[3, 2]  N=200  M=4000 loop    1.307 s  compute   1.091  exchange  0.288  wait  0.000
+stages  overlap    p=6  dims=[3, 2]  N=200  M=4000 loop    1.724 s  compute   1.442  exchange  0.000  wait  0.367
+stages  numpy      p=8  dims=[4, 2]  N=200  M=4000 loop    1.297 s  compute   1.097  exchange  0.418  wait  0.000
+stages  shift      p=8  dims=[4, 2]  N=200  M=4000 loop    1.336 s  compute   1.058  exchange  0.380  wait  0.000
+stages  persistent p=8  dims=[4, 2]  N=200  M=4000 loop    1.273 s  compute   1.009  exchange  0.338  wait  0.000
+stages  overlap    p=8  dims=[4, 2]  N=200  M=4000 loop    1.707 s  compute   1.468  exchange  0.000  wait  0.506
+stages  numpy      p=9  dims=[3, 3]  N=200  M=4000 loop    1.247 s  compute   1.081  exchange  0.257  wait  0.000
+stages  shift      p=9  dims=[3, 3]  N=200  M=4000 loop    1.255 s  compute   1.088  exchange  0.347  wait  0.000
+stages  persistent p=9  dims=[3, 3]  N=200  M=4000 loop    1.196 s  compute   1.053  exchange  0.311  wait  0.000
+stages  overlap    p=9  dims=[3, 3]  N=200  M=4000 loop    1.831 s  compute   1.645  exchange  0.000  wait  0.521
+stages  numpy      p=12 dims=[4, 3]  N=200  M=4000 loop    1.537 s  compute   0.903  exchange  0.667  wait  0.000
+stages  shift      p=12 dims=[4, 3]  N=200  M=4000 loop    1.701 s  compute   0.887  exchange  0.845  wait  0.000
+stages  persistent p=12 dims=[4, 3]  N=200  M=4000 loop    1.124 s  compute   0.928  exchange  0.226  wait  0.000
+stages  overlap    p=12 dims=[4, 3]  N=200  M=4000 loop    1.975 s  compute   1.699  exchange  0.000  wait  0.687
+stages  numpy      p=16 dims=[4, 4]  N=200  M=4000 loop    2.053 s  compute   0.738  exchange  1.336  wait  0.000
+stages  shift      p=16 dims=[4, 4]  N=200  M=4000 loop    2.200 s  compute   0.760  exchange  1.428  wait  0.000
+stages  persistent p=16 dims=[4, 4]  N=200  M=4000 loop    1.991 s  compute   0.785  exchange  1.235  wait  0.000
+stages  overlap    p=16 dims=[4, 4]  N=200  M=4000 loop    2.993 s  compute   1.578  exchange  0.000  wait  1.836
+large   numpy      p=1  dims=[1]     N=1000 M=300  loop   15.542 s  compute  15.513  exchange  0.003  wait  0.000
+large   shift      p=1  dims=[1]     N=1000 M=300  loop   15.784 s  compute  15.748  exchange  0.010  wait  0.000
+large   persistent p=1  dims=[1]     N=1000 M=300  loop   15.483 s  compute  15.449  exchange  0.009  wait  0.000
+large   overlap    p=1  dims=[1]     N=1000 M=300  loop   15.638 s  compute  15.605  exchange  0.000  wait  0.007
+large   numpy      p=2  dims=[2]     N=1000 M=300  loop   10.662 s  compute  10.563  exchange  0.103  wait  0.000
+large   shift      p=2  dims=[2]     N=1000 M=300  loop   10.852 s  compute  10.763  exchange  0.148  wait  0.000
+large   persistent p=2  dims=[2]     N=1000 M=300  loop   10.853 s  compute  10.421  exchange  0.602  wait  0.000
+large   overlap    p=2  dims=[2]     N=1000 M=300  loop   11.253 s  compute  11.222  exchange  0.000  wait  0.142
+large   numpy      p=4  dims=[4]     N=1000 M=300  loop    8.063 s  compute   7.723  exchange  0.485  wait  0.000
+large   shift      p=4  dims=[4]     N=1000 M=300  loop    7.999 s  compute   7.481  exchange  0.628  wait  0.000
+large   persistent p=4  dims=[4]     N=1000 M=300  loop    7.941 s  compute   7.645  exchange  0.602  wait  0.000
+large   overlap    p=4  dims=[4]     N=1000 M=300  loop    7.245 s  compute   7.138  exchange  0.000  wait  0.182
+large   numpy      p=6  dims=[6]     N=1000 M=300  loop    7.233 s  compute   6.823  exchange  0.655  wait  0.000
+large   shift      p=6  dims=[6]     N=1000 M=300  loop    7.169 s  compute   6.678  exchange  0.801  wait  0.000
+large   persistent p=6  dims=[6]     N=1000 M=300  loop    6.974 s  compute   6.499  exchange  0.800  wait  0.000
+large   overlap    p=6  dims=[6]     N=1000 M=300  loop    6.786 s  compute   6.732  exchange  0.000  wait  0.342
+large   numpy      p=8  dims=[8]     N=1000 M=300  loop    6.201 s  compute   5.968  exchange  0.823  wait  0.000
+large   shift      p=8  dims=[8]     N=1000 M=300  loop    6.319 s  compute   5.973  exchange  0.859  wait  0.000
+large   persistent p=8  dims=[8]     N=1000 M=300  loop    5.872 s  compute   5.703  exchange  1.205  wait  0.000
+large   overlap    p=8  dims=[8]     N=1000 M=300  loop    5.945 s  compute   5.909  exchange  0.000  wait  0.603
+large   numpy      p=9  dims=[9]     N=1000 M=300  loop    5.488 s  compute   5.263  exchange  1.151  wait  0.000
+large   shift      p=9  dims=[9]     N=1000 M=300  loop    5.680 s  compute   5.434  exchange  0.999  wait  0.000
+large   persistent p=9  dims=[9]     N=1000 M=300  loop    5.600 s  compute   5.348  exchange  1.200  wait  0.000
+large   overlap    p=9  dims=[9]     N=1000 M=300  loop    5.113 s  compute   4.978  exchange  0.000  wait  0.244
+large   numpy      p=12 dims=[12]    N=1000 M=300  loop    5.061 s  compute   4.499  exchange  1.012  wait  0.000
+large   shift      p=12 dims=[12]    N=1000 M=300  loop    5.198 s  compute   4.086  exchange  1.457  wait  0.000
+large   persistent p=12 dims=[12]    N=1000 M=300  loop    5.108 s  compute   4.396  exchange  1.256  wait  0.000
+large   overlap    p=12 dims=[12]    N=1000 M=300  loop    4.987 s  compute   4.391  exchange  0.000  wait  0.876
+large   numpy      p=16 dims=[16]    N=1000 M=300  loop    4.631 s  compute   2.687  exchange  2.309  wait  0.000
+large   shift      p=16 dims=[16]    N=1000 M=300  loop    4.759 s  compute   2.801  exchange  2.276  wait  0.000
+large   persistent p=16 dims=[16]    N=1000 M=300  loop    4.842 s  compute   2.888  exchange  2.505  wait  0.000
+large   overlap    p=16 dims=[16]    N=1000 M=300  loop    4.388 s  compute   2.713  exchange  0.000  wait  2.187
+large   numpy      p=1  dims=[1]     N=1000 M=300  loop   16.384 s  compute  16.354  exchange  0.003  wait  0.000
+large   shift      p=1  dims=[1]     N=1000 M=300  loop   16.463 s  compute  16.428  exchange  0.010  wait  0.000
+large   persistent p=1  dims=[1]     N=1000 M=300  loop   15.887 s  compute  15.852  exchange  0.009  wait  0.000
+large   overlap    p=1  dims=[1]     N=1000 M=300  loop   16.044 s  compute  16.012  exchange  0.000  wait  0.007
+large   numpy      p=2  dims=[2]     N=1000 M=300  loop   11.318 s  compute  11.204  exchange  0.109  wait  0.000
+large   shift      p=2  dims=[2]     N=1000 M=300  loop   11.322 s  compute  11.219  exchange  0.108  wait  0.000
+large   persistent p=2  dims=[2]     N=1000 M=300  loop   11.519 s  compute  11.434  exchange  0.126  wait  0.000
+large   overlap    p=2  dims=[2]     N=1000 M=300  loop   10.034 s  compute  10.000  exchange  0.000  wait  0.018
+large   numpy      p=4  dims=[4]     N=1000 M=300  loop    7.747 s  compute   7.451  exchange  0.653  wait  0.000
+large   shift      p=4  dims=[4]     N=1000 M=300  loop    7.723 s  compute   7.410  exchange  0.784  wait  0.000
+large   persistent p=4  dims=[4]     N=1000 M=300  loop    7.607 s  compute   7.234  exchange  0.624  wait  0.000
+large   overlap    p=4  dims=[4]     N=1000 M=300  loop    7.448 s  compute   7.396  exchange  0.000  wait  0.121
+large   numpy      p=6  dims=[6]     N=1000 M=300  loop    7.201 s  compute   6.830  exchange  0.721  wait  0.000
+large   shift      p=6  dims=[6]     N=1000 M=300  loop    6.922 s  compute   6.358  exchange  0.727  wait  0.000
+large   persistent p=6  dims=[6]     N=1000 M=300  loop    7.172 s  compute   6.684  exchange  0.920  wait  0.000
+large   overlap    p=6  dims=[6]     N=1000 M=300  loop    6.861 s  compute   6.791  exchange  0.000  wait  0.288
+large   numpy      p=8  dims=[8]     N=1000 M=300  loop    5.969 s  compute   5.690  exchange  0.975  wait  0.000
+large   shift      p=8  dims=[8]     N=1000 M=300  loop    5.946 s  compute   5.647  exchange  0.918  wait  0.000
+large   persistent p=8  dims=[8]     N=1000 M=300  loop    6.423 s  compute   6.214  exchange  0.824  wait  0.000
+large   overlap    p=8  dims=[8]     N=1000 M=300  loop    5.901 s  compute   5.807  exchange  0.000  wait  0.413
+large   numpy      p=9  dims=[9]     N=1000 M=300  loop    5.609 s  compute   5.323  exchange  1.092  wait  0.000
+large   shift      p=9  dims=[9]     N=1000 M=300  loop    5.661 s  compute   5.362  exchange  1.044  wait  0.000
+large   persistent p=9  dims=[9]     N=1000 M=300  loop    5.713 s  compute   5.509  exchange  0.761  wait  0.000
+large   overlap    p=9  dims=[9]     N=1000 M=300  loop    5.403 s  compute   5.357  exchange  0.000  wait  0.292
+large   numpy      p=12 dims=[12]    N=1000 M=300  loop    5.407 s  compute   4.607  exchange  1.197  wait  0.000
+large   shift      p=12 dims=[12]    N=1000 M=300  loop    5.309 s  compute   4.294  exchange  1.361  wait  0.000
+large   persistent p=12 dims=[12]    N=1000 M=300  loop    5.141 s  compute   4.284  exchange  1.288  wait  0.000
+large   overlap    p=12 dims=[12]    N=1000 M=300  loop    5.403 s  compute   4.959  exchange  0.000  wait  0.937
+large   numpy      p=16 dims=[16]    N=1000 M=300  loop    4.753 s  compute   2.934  exchange  2.334  wait  0.000
+large   shift      p=16 dims=[16]    N=1000 M=300  loop    4.708 s  compute   2.675  exchange  2.292  wait  0.000
+large   persistent p=16 dims=[16]    N=1000 M=300  loop    4.732 s  compute   2.920  exchange  2.200  wait  0.000
+large   overlap    p=16 dims=[16]    N=1000 M=300  loop    4.562 s  compute   3.045  exchange  0.000  wait  1.849

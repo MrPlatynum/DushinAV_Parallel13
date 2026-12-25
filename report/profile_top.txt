@@ -1,0 +1,125 @@
+## lecture, p = 1, процесс 0: всего 15.973 с (M = 100)
+   ncalls   tottime   cumtime  функция
+      100    15.964    15.964  heat13.py:34 step_lecture
+        1     0.003    15.973  heat13.py:162 solve
+      101     0.003     0.003  heat2d.py:60 set_boundary
+        1     0.002     0.002  heat2d.py:40 u_init
+      100     0.000     0.000  heat13.py:111 chain
+        1     0.000     0.001  heat13.py:225 gather
+
+## lecture, p = 4, процесс 0: всего 4.685 с (M = 100)
+   ncalls   tottime   cumtime  функция
+      100     4.360     4.360  heat13.py:34 step_lecture
+      100     0.319     0.319  heat13.py:111 chain
+        1     0.003     4.685  heat13.py:162 solve
+      101     0.002     0.002  heat2d.py:60 set_boundary
+        1     0.000     0.001  heat13.py:225 gather
+        1     0.000     0.000  heat2d.py:40 u_init
+
+## lecture, p = 4, процесс 2: всего 4.685 с (M = 100)
+   ncalls   tottime   cumtime  функция
+      100     4.377     4.377  heat13.py:34 step_lecture
+      100     0.302     0.302  heat13.py:111 chain
+        1     0.003     4.685  heat13.py:162 solve
+      101     0.002     0.002  heat2d.py:60 set_boundary
+        1     0.000     0.000  heat2d.py:40 u_init
+        1     0.000     0.000  heat13.py:225 gather
+
+## lecture, p = 4, процесс 3: всего 4.685 с (M = 100)
+   ncalls   tottime   cumtime  функция
+      100     4.297     4.297  heat13.py:34 step_lecture
+      100     0.382     0.382  heat13.py:111 chain
+        1     0.003     4.685  heat13.py:162 solve
+      101     0.002     0.002  heat2d.py:60 set_boundary
+        1     0.000     0.000  heat2d.py:40 u_init
+        1     0.000     0.000  heat13.py:225 gather
+
+## numpy, p = 1, процесс 0: всего 5.503 с (M = 4000)
+   ncalls   tottime   cumtime  функция
+     4000     5.037     5.037  heat13.py:46 step_numpy
+        1     0.436     5.503  heat13.py:162 solve
+     4001     0.023     0.024  heat2d.py:60 set_boundary
+     4000     0.004     0.004  heat13.py:111 chain
+        1     0.001     0.001  heat2d.py:40 u_init
+     4001     0.000     0.000  heat2d.py:44 u_left
+
+## numpy, p = 16, процесс 0: всего 2.455 с (M = 4000)
+   ncalls   tottime   cumtime  функция
+     4000     1.610     1.610  heat13.py:111 chain
+     4000     0.758     0.758  heat13.py:46 step_numpy
+        1     0.050     2.455  heat13.py:162 solve
+     4001     0.029     0.031  heat2d.py:60 set_boundary
+        1     0.004     0.005  heat13.py:225 gather
+     4001     0.001     0.001  heat2d.py:44 u_left
+
+## numpy, p = 16, процесс 8: всего 2.452 с (M = 4000)
+   ncalls   tottime   cumtime  функция
+     4000     1.615     1.615  heat13.py:111 chain
+     4000     0.769     0.769  heat13.py:46 step_numpy
+        1     0.047     2.452  heat13.py:162 solve
+     4001     0.019     0.020  heat2d.py:60 set_boundary
+     4001     0.001     0.001  heat2d.py:56 u_bottom
+       34     0.001     0.001  heat2d.py:141 block_sizes
+
+## numpy, p = 16, процесс 15: всего 2.453 с (M = 4000)
+   ncalls   tottime   cumtime  функция
+     4000     1.645     1.645  heat13.py:111 chain
+     4000     0.731     0.731  heat13.py:46 step_numpy
+        1     0.048     2.453  heat13.py:162 solve
+     4001     0.026     0.028  heat2d.py:60 set_boundary
+     4001     0.001     0.001  heat2d.py:48 u_right
+     4001     0.001     0.001  heat2d.py:56 u_bottom
+
+## shift, p = 16, процесс 0: всего 3.099 с (M = 4000)
+   ncalls   tottime   cumtime  функция
+     4000     2.164     2.170  heat13.py:118 shift
+     4000     0.813     0.813  heat13.py:46 step_numpy
+        1     0.064     3.099  heat13.py:162 solve
+     4001     0.031     0.033  heat2d.py:60 set_boundary
+        1     0.016     0.017  heat13.py:225 gather
+     8000     0.004     0.004  setdefault' of 'dict)
+
+## shift, p = 16, процесс 8: всего 3.083 с (M = 4000)
+   ncalls   tottime   cumtime  функция
+     4000     2.147     2.153  heat13.py:118 shift
+     4000     0.844     0.844  heat13.py:46 step_numpy
+        1     0.060     3.083  heat13.py:162 solve
+     4001     0.021     0.023  heat2d.py:60 set_boundary
+     8000     0.004     0.004  setdefault' of 'dict)
+     4000     0.002     0.002  values' of 'dict)
+
+## shift, p = 16, процесс 15: всего 3.079 с (M = 4000)
+   ncalls   tottime   cumtime  функция
+     4000     2.226     2.232  heat13.py:118 shift
+     4000     0.753     0.753  heat13.py:46 step_numpy
+        1     0.060     3.078  heat13.py:162 solve
+     4001     0.029     0.031  heat2d.py:60 set_boundary
+     8000     0.004     0.004  setdefault' of 'dict)
+     4000     0.002     0.002  values' of 'dict)
+
+## overlap, p = 16, процесс 0: всего 6.209 с (M = 4000)
+   ncalls   tottime   cumtime  функция
+     4000     4.947     4.947  heat13.py:132 wait
+    20000     1.067     1.067  heat13.py:46 step_numpy
+        1     0.110     6.209  heat13.py:162 solve
+     4001     0.040     0.042  heat2d.py:60 set_boundary
+     4000     0.039     0.039  heat13.py:129 start
+        1     0.003     0.004  heat13.py:225 gather
+
+## overlap, p = 16, процесс 8: всего 6.208 с (M = 4000)
+   ncalls   tottime   cumtime  функция
+     4000     4.728     4.728  heat13.py:132 wait
+    20000     1.288     1.288  heat13.py:46 step_numpy
+        1     0.112     6.208  heat13.py:162 solve
+     4000     0.052     0.052  heat13.py:129 start
+     4001     0.024     0.026  heat2d.py:60 set_boundary
+     4001     0.001     0.001  heat2d.py:56 u_bottom
+
+## overlap, p = 16, процесс 15: всего 6.204 с (M = 4000)
+   ncalls   tottime   cumtime  функция
+     4000     5.038     5.038  heat13.py:132 wait
+    20000     0.988     0.988  heat13.py:46 step_numpy
+        1     0.102     6.204  heat13.py:162 solve
+     4000     0.038     0.038  heat13.py:129 start
+     4001     0.033     0.035  heat2d.py:60 set_boundary
+     4001     0.001     0.001  heat2d.py:48 u_right
